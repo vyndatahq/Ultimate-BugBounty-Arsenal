@@ -1,7 +1,9 @@
 <div align="center">
   <img src="docs/images/logo_white.png" alt="ShallVhack Logo" width="400">
-  <a href="https://www.shallvhack.com/ShallVhack-Ultimate-BugBounty-Arsenal">ShallVhack Ultimate Bug Bounty Arsenal</a>
 </div>
+
+[ShallVhack Ultimate Bug Bounty Arsenal](https://www.shallvhack.com/ShallVhack-Ultimate-BugBounty-Arsenal)
+
 
 
 # ShallVhack Ultimate Bug Bounty Arsenal
