@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/images/logo_white.png" alt="ShallVhack Logo" width="200">
+  <img src="docs/images/logo_white.png" alt="ShallVhack Logo" width="400">
 </div>
 
 # ShallVhack Ultimate Bug Bounty Arsenal
