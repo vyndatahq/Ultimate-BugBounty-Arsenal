@@ -1,10 +1,17 @@
 <div align="center">
-  <img src="http://www.shallvhack.com/ShallVhack-Ultimate-BugBounty-Arsenal/images/logo_white.png" alt="ShallVhack Logo" width="400">
+  <a href="https://vyndata.net">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vyndatahq/.github/main/profile/assets/vyndata-logo-on-dark.svg">
+      <img src="https://raw.githubusercontent.com/vyndatahq/.github/main/profile/assets/vyndata-logo-on-light.svg" alt="Vyndata" width="320">
+    </picture>
+  </a>
 </div>
 
-[ShallVhack Ultimate Bug Bounty Arsenal](https://www.shallvhack.com/ShallVhack-Ultimate-BugBounty-Arsenal)
+[Ultimate Bug Bounty Arsenal, live page](https://www.shallvhack.com/ShallVhack-Ultimate-BugBounty-Arsenal)
 
-# ShallVhack Ultimate Bug Bounty Arsenal
+# Ultimate Bug Bounty Arsenal
+
+By Vyndata (formerly ShallVhack).
 
 > A comprehensive, modern bug bounty hunting resource synthesizing methodologies, payloads, automation techniques, and reconnaissance strategies for 2025.
 
@@ -15,7 +22,7 @@ This repository is a complete guide for bug bounty hunters, penetration testers,
 ## 🎯 Repository Structure
 
 ```
-ShallVhack-Ultimate-BugBounty-Arsenal/
+Ultimate-BugBounty-Arsenal/
 ├── reconnaissance/          # Asset discovery and information gathering
 ├── enumeration/            # Service and technology enumeration
 ├── vulnerabilities/        # Vulnerability-specific testing guides
